@@ -1,0 +1,409 @@
+0 verbose cli C:\Program Files\nodejs\node.exe C:\Program Files\nodejs\node_modules\npm\bin\npm-cli.js
+1 info using npm@10.9.3
+2 info using node@v22.20.0
+3 silly config load:file:C:\Program Files\nodejs\node_modules\npm\npmrc
+4 silly config load:file:D:\원소스톤\.npmrc
+5 silly config load:file:C:\Users\sajikms\.npmrc
+6 silly config load:file:C:\Users\sajikms\AppData\Roaming\npm\etc\npmrc
+7 verbose title npm install
+8 verbose argv "install" "--cache" ".npm-cache"
+9 verbose logfile logs-max:10 dir:D:\원소스톤\.npm-cache\_logs\2026-05-10T04_18_19_283Z-
+10 verbose logfile D:\원소스톤\.npm-cache\_logs\2026-05-10T04_18_19_283Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4345298944 maxSize:1086324736 maxEntrySize:543162368
+13 silly idealTree buildDeps
+14 silly fetch manifest @types/react@^18.2.79
+15 silly packumentCache full:https://registry.npmjs.org/@types%2freact cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/@types%2freact 376ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/@types%2freact set size:undefined disposed:false
+18 silly fetch manifest @types/react-dom@^18.2.25
+19 silly packumentCache full:https://registry.npmjs.org/@types%2freact-dom cache-miss
+20 http fetch GET 200 https://registry.npmjs.org/@types%2freact-dom 61ms (cache miss)
+21 silly packumentCache full:https://registry.npmjs.org/@types%2freact-dom set size:undefined disposed:false
+22 silly placeDep ROOT @types/react@18.3.28 OK for: element-stone-battle@1.0.0 want: ^18.2.79
+23 silly placeDep ROOT @types/react-dom@18.3.7 OK for: element-stone-battle@1.0.0 want: ^18.2.25
+24 silly fetch manifest csstype@^3.2.2
+25 silly packumentCache full:https://registry.npmjs.org/csstype cache-miss
+26 silly fetch manifest @types/prop-types@*
+27 silly packumentCache full:https://registry.npmjs.org/@types%2fprop-types cache-miss
+28 http fetch GET 200 https://registry.npmjs.org/csstype 58ms (cache miss)
+29 silly packumentCache full:https://registry.npmjs.org/csstype set size:undefined disposed:false
+30 http fetch GET 200 https://registry.npmjs.org/@types%2fprop-types 92ms (cache miss)
+31 silly packumentCache full:https://registry.npmjs.org/@types%2fprop-types set size:undefined disposed:false
+32 silly placeDep ROOT @types/prop-types@15.7.15 OK for: @types/react@18.3.28 want: *
+33 silly placeDep ROOT csstype@3.2.3 OK for: @types/react@18.3.28 want: ^3.2.2
+34 silly reify moves {}
+35 silly audit bulk request {
+35 silly audit   '@alloc/quick-lru': [ '5.2.0' ],
+35 silly audit   '@babel/code-frame': [ '7.29.0' ],
+35 silly audit   '@babel/compat-data': [ '7.29.3' ],
+35 silly audit   '@babel/core': [ '7.29.0' ],
+35 silly audit   '@babel/generator': [ '7.29.1' ],
+35 silly audit   '@babel/helper-compilation-targets': [ '7.28.6' ],
+35 silly audit   '@babel/helper-globals': [ '7.28.0' ],
+35 silly audit   '@babel/helper-module-imports': [ '7.28.6' ],
+35 silly audit   '@babel/helper-module-transforms': [ '7.28.6' ],
+35 silly audit   '@babel/helper-plugin-utils': [ '7.28.6' ],
+35 silly audit   '@babel/helper-string-parser': [ '7.27.1' ],
+35 silly audit   '@babel/helper-validator-identifier': [ '7.28.5' ],
+35 silly audit   '@babel/helper-validator-option': [ '7.27.1' ],
+35 silly audit   '@babel/helpers': [ '7.29.2' ],
+35 silly audit   '@babel/parser': [ '7.29.3' ],
+35 silly audit   '@babel/plugin-transform-react-jsx-self': [ '7.27.1' ],
+35 silly audit   '@babel/plugin-transform-react-jsx-source': [ '7.27.1' ],
+35 silly audit   '@babel/template': [ '7.28.6' ],
+35 silly audit   '@babel/traverse': [ '7.29.0' ],
+35 silly audit   '@babel/types': [ '7.29.0' ],
+35 silly audit   '@esbuild/aix-ppc64': [ '0.21.5' ],
+35 silly audit   '@esbuild/android-arm': [ '0.21.5' ],
+35 silly audit   '@esbuild/android-arm64': [ '0.21.5' ],
+35 silly audit   '@esbuild/android-x64': [ '0.21.5' ],
+35 silly audit   '@esbuild/darwin-arm64': [ '0.21.5' ],
+35 silly audit   '@esbuild/darwin-x64': [ '0.21.5' ],
+35 silly audit   '@esbuild/freebsd-arm64': [ '0.21.5' ],
+35 silly audit   '@esbuild/freebsd-x64': [ '0.21.5' ],
+35 silly audit   '@esbuild/linux-arm': [ '0.21.5' ],
+35 silly audit   '@esbuild/linux-arm64': [ '0.21.5' ],
+35 silly audit   '@esbuild/linux-ia32': [ '0.21.5' ],
+35 silly audit   '@esbuild/linux-loong64': [ '0.21.5' ],
+35 silly audit   '@esbuild/linux-mips64el': [ '0.21.5' ],
+35 silly audit   '@esbuild/linux-ppc64': [ '0.21.5' ],
+35 silly audit   '@esbuild/linux-riscv64': [ '0.21.5' ],
+35 silly audit   '@esbuild/linux-s390x': [ '0.21.5' ],
+35 silly audit   '@esbuild/linux-x64': [ '0.21.5' ],
+35 silly audit   '@esbuild/netbsd-x64': [ '0.21.5' ],
+35 silly audit   '@esbuild/openbsd-x64': [ '0.21.5' ],
+35 silly audit   '@esbuild/sunos-x64': [ '0.21.5' ],
+35 silly audit   '@esbuild/win32-arm64': [ '0.21.5' ],
+35 silly audit   '@esbuild/win32-ia32': [ '0.21.5' ],
+35 silly audit   '@esbuild/win32-x64': [ '0.21.5' ],
+35 silly audit   '@jridgewell/gen-mapping': [ '0.3.13' ],
+35 silly audit   '@jridgewell/remapping': [ '2.3.5' ],
+35 silly audit   '@jridgewell/resolve-uri': [ '3.1.2' ],
+35 silly audit   '@jridgewell/sourcemap-codec': [ '1.5.5' ],
+35 silly audit   '@jridgewell/trace-mapping': [ '0.3.31' ],
+35 silly audit   '@nodelib/fs.scandir': [ '2.1.5' ],
+35 silly audit   '@nodelib/fs.stat': [ '2.0.5' ],
+35 silly audit   '@nodelib/fs.walk': [ '1.2.8' ],
+35 silly audit   '@rolldown/pluginutils': [ '1.0.0-beta.27' ],
+35 silly audit   '@rollup/rollup-android-arm-eabi': [ '4.60.3' ],
+35 silly audit   '@rollup/rollup-android-arm64': [ '4.60.3' ],
+35 silly audit   '@rollup/rollup-darwin-arm64': [ '4.60.3' ],
+35 silly audit   '@rollup/rollup-darwin-x64': [ '4.60.3' ],
+35 silly audit   '@rollup/rollup-freebsd-arm64': [ '4.60.3' ],
+35 silly audit   '@rollup/rollup-freebsd-x64': [ '4.60.3' ],
+35 silly audit   '@rollup/rollup-linux-arm-gnueabihf': [ '4.60.3' ],
+35 silly audit   '@rollup/rollup-linux-arm-musleabihf': [ '4.60.3' ],
+35 silly audit   '@rollup/rollup-linux-arm64-gnu': [ '4.60.3' ],
+35 silly audit   '@rollup/rollup-linux-arm64-musl': [ '4.60.3' ],
+35 silly audit   '@rollup/rollup-linux-loong64-gnu': [ '4.60.3' ],
+35 silly audit   '@rollup/rollup-linux-loong64-musl': [ '4.60.3' ],
+35 silly audit   '@rollup/rollup-linux-ppc64-gnu': [ '4.60.3' ],
+35 silly audit   '@rollup/rollup-linux-ppc64-musl': [ '4.60.3' ],
+35 silly audit   '@rollup/rollup-linux-riscv64-gnu': [ '4.60.3' ],
+35 silly audit   '@rollup/rollup-linux-riscv64-musl': [ '4.60.3' ],
+35 silly audit   '@rollup/rollup-linux-s390x-gnu': [ '4.60.3' ],
+35 silly audit   '@rollup/rollup-linux-x64-gnu': [ '4.60.3' ],
+35 silly audit   '@rollup/rollup-linux-x64-musl': [ '4.60.3' ],
+35 silly audit   '@rollup/rollup-openbsd-x64': [ '4.60.3' ],
+35 silly audit   '@rollup/rollup-openharmony-arm64': [ '4.60.3' ],
+35 silly audit   '@rollup/rollup-win32-arm64-msvc': [ '4.60.3' ],
+35 silly audit   '@rollup/rollup-win32-ia32-msvc': [ '4.60.3' ],
+35 silly audit   '@rollup/rollup-win32-x64-gnu': [ '4.60.3' ],
+35 silly audit   '@rollup/rollup-win32-x64-msvc': [ '4.60.3' ],
+35 silly audit   '@types/babel__core': [ '7.20.5' ],
+35 silly audit   '@types/babel__generator': [ '7.27.0' ],
+35 silly audit   '@types/babel__template': [ '7.4.4' ],
+35 silly audit   '@types/babel__traverse': [ '7.28.0' ],
+35 silly audit   '@types/estree': [ '1.0.8' ],
+35 silly audit   '@vitejs/plugin-react': [ '4.7.0' ],
+35 silly audit   'any-promise': [ '1.3.0' ],
+35 silly audit   anymatch: [ '3.1.3' ],
+35 silly audit   arg: [ '5.0.2' ],
+35 silly audit   autoprefixer: [ '10.5.0' ],
+35 silly audit   'baseline-browser-mapping': [ '2.10.29' ],
+35 silly audit   'binary-extensions': [ '2.3.0' ],
+35 silly audit   braces: [ '3.0.3' ],
+35 silly audit   browserslist: [ '4.28.2' ],
+35 silly audit   'camelcase-css': [ '2.0.1' ],
+35 silly audit   'caniuse-lite': [ '1.0.30001792' ],
+35 silly audit   chokidar: [ '3.6.0' ],
+35 silly audit   'glob-parent': [ '5.1.2', '6.0.2' ],
+35 silly audit   commander: [ '4.1.1' ],
+35 silly audit   'convert-source-map': [ '2.0.0' ],
+35 silly audit   cssesc: [ '3.0.0' ],
+35 silly audit   debug: [ '4.4.3' ],
+35 silly audit   didyoumean: [ '1.2.2' ],
+35 silly audit   dlv: [ '1.1.3' ],
+35 silly audit   'electron-to-chromium': [ '1.5.353' ],
+35 silly audit   'es-errors': [ '1.3.0' ],
+35 silly audit   esbuild: [ '0.21.5' ],
+35 silly audit   escalade: [ '3.2.0' ],
+35 silly audit   'fast-glob': [ '3.3.3' ],
+35 silly audit   fastq: [ '1.20.1' ],
+35 silly audit   'fill-range': [ '7.1.1' ],
+35 silly audit   'fraction.js': [ '5.3.4' ],
+35 silly audit   fsevents: [ '2.3.3' ],
+35 silly audit   'function-bind': [ '1.1.2' ],
+35 silly audit   gensync: [ '1.0.0-beta.2' ],
+35 silly audit   hasown: [ '2.0.3' ],
+35 silly audit   'is-binary-path': [ '2.1.0' ],
+35 silly audit   'is-core-module': [ '2.16.2' ],
+35 silly audit   'is-extglob': [ '2.1.1' ],
+35 silly audit   'is-glob': [ '4.0.3' ],
+35 silly audit   'is-number': [ '7.0.0' ],
+35 silly audit   jiti: [ '1.21.7' ],
+35 silly audit   'js-tokens': [ '4.0.0' ],
+35 silly audit   jsesc: [ '3.1.0' ],
+35 silly audit   json5: [ '2.2.3' ],
+35 silly audit   lilconfig: [ '3.1.3' ],
+35 silly audit   'lines-and-columns': [ '1.2.4' ],
+35 silly audit   'loose-envify': [ '1.4.0' ],
+35 silly audit   'lru-cache': [ '5.1.1' ],
+35 silly audit   merge2: [ '1.4.1' ],
+35 silly audit   micromatch: [ '4.0.8' ],
+35 silly audit   ms: [ '2.1.3' ],
+35 silly audit   mz: [ '2.7.0' ],
+35 silly audit   nanoid: [ '3.3.12' ],
+35 silly audit   'node-releases': [ '2.0.38' ],
+35 silly audit   'normalize-path': [ '3.0.0' ],
+35 silly audit   'object-assign': [ '4.1.1' ],
+35 silly audit   'object-hash': [ '3.0.0' ],
+35 silly audit   'path-parse': [ '1.0.7' ],
+35 silly audit   picocolors: [ '1.1.1' ],
+35 silly audit   picomatch: [ '2.3.2', '4.0.4' ],
+35 silly audit   pify: [ '2.3.0' ],
+35 silly audit   pirates: [ '4.0.7' ],
+35 silly audit   postcss: [ '8.5.14' ],
+35 silly audit   'postcss-import': [ '15.1.0' ],
+35 silly audit   'postcss-js': [ '4.1.0' ],
+35 silly audit   'postcss-load-config': [ '6.0.1' ],
+35 silly audit   'postcss-nested': [ '6.2.0' ],
+35 silly audit   'postcss-selector-parser': [ '6.1.2' ],
+35 silly audit   'postcss-value-parser': [ '4.2.0' ],
+35 silly audit   'queue-microtask': [ '1.2.3' ],
+35 silly audit   react: [ '18.3.1' ],
+35 silly audit   'react-dom': [ '18.3.1' ],
+35 silly audit   'react-refresh': [ '0.17.0' ],
+35 silly audit   'read-cache': [ '1.0.0' ],
+35 silly audit   readdirp: [ '3.6.0' ],
+35 silly audit   resolve: [ '1.22.12' ],
+35 silly audit   reusify: [ '1.1.0' ],
+35 silly audit   rollup: [ '4.60.3' ],
+35 silly audit   'run-parallel': [ '1.2.0' ],
+35 silly audit   scheduler: [ '0.23.2' ],
+35 silly audit   semver: [ '6.3.1' ],
+35 silly audit   'source-map-js': [ '1.2.1' ],
+35 silly audit   sucrase: [ '3.35.1' ],
+35 silly audit   'supports-preserve-symlinks-flag': [ '1.0.0' ],
+35 silly audit   tailwindcss: [ '3.4.19' ],
+35 silly audit   thenify: [ '3.3.1' ],
+35 silly audit   'thenify-all': [ '1.6.0' ],
+35 silly audit   tinyglobby: [ '0.2.16' ],
+35 silly audit   fdir: [ '6.5.0' ],
+35 silly audit   'to-regex-range': [ '5.0.1' ],
+35 silly audit   'ts-interface-checker': [ '0.1.13' ],
+35 silly audit   typescript: [ '5.9.3' ],
+35 silly audit   'update-browserslist-db': [ '1.2.3' ],
+35 silly audit   'util-deprecate': [ '1.0.2' ],
+35 silly audit   vite: [ '5.4.21' ],
+35 silly audit   yallist: [ '3.1.1' ],
+35 silly audit   '@types/react': [ '18.3.28' ],
+35 silly audit   '@types/react-dom': [ '18.3.7' ],
+35 silly audit   '@types/prop-types': [ '15.7.15' ],
+35 silly audit   csstype: [ '3.2.3' ]
+35 silly audit }
+36 verbose reify failed optional dependency D:\원소스톤\node_modules\fsevents
+37 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\fsevents' ]
+38 verbose reify failed optional dependency D:\원소스톤\node_modules\@rollup\rollup-win32-ia32-msvc
+39 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@rollup\\rollup-win32-ia32-msvc' ]
+40 verbose reify failed optional dependency D:\원소스톤\node_modules\@rollup\rollup-win32-arm64-msvc
+41 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@rollup\\rollup-win32-arm64-msvc' ]
+42 verbose reify failed optional dependency D:\원소스톤\node_modules\@rollup\rollup-openharmony-arm64
+43 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@rollup\\rollup-openharmony-arm64' ]
+44 verbose reify failed optional dependency D:\원소스톤\node_modules\@rollup\rollup-openbsd-x64
+45 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@rollup\\rollup-openbsd-x64' ]
+46 verbose reify failed optional dependency D:\원소스톤\node_modules\@rollup\rollup-linux-x64-musl
+47 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@rollup\\rollup-linux-x64-musl' ]
+48 verbose reify failed optional dependency D:\원소스톤\node_modules\@rollup\rollup-linux-x64-gnu
+49 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@rollup\\rollup-linux-x64-gnu' ]
+50 verbose reify failed optional dependency D:\원소스톤\node_modules\@rollup\rollup-linux-s390x-gnu
+51 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@rollup\\rollup-linux-s390x-gnu' ]
+52 verbose reify failed optional dependency D:\원소스톤\node_modules\@rollup\rollup-linux-riscv64-musl
+53 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@rollup\\rollup-linux-riscv64-musl' ]
+54 verbose reify failed optional dependency D:\원소스톤\node_modules\@rollup\rollup-linux-riscv64-gnu
+55 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@rollup\\rollup-linux-riscv64-gnu' ]
+56 verbose reify failed optional dependency D:\원소스톤\node_modules\@rollup\rollup-linux-ppc64-musl
+57 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@rollup\\rollup-linux-ppc64-musl' ]
+58 verbose reify failed optional dependency D:\원소스톤\node_modules\@rollup\rollup-linux-ppc64-gnu
+59 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@rollup\\rollup-linux-ppc64-gnu' ]
+60 verbose reify failed optional dependency D:\원소스톤\node_modules\@rollup\rollup-linux-loong64-musl
+61 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@rollup\\rollup-linux-loong64-musl' ]
+62 verbose reify failed optional dependency D:\원소스톤\node_modules\@rollup\rollup-linux-loong64-gnu
+63 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@rollup\\rollup-linux-loong64-gnu' ]
+64 verbose reify failed optional dependency D:\원소스톤\node_modules\@rollup\rollup-linux-arm64-musl
+65 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@rollup\\rollup-linux-arm64-musl' ]
+66 verbose reify failed optional dependency D:\원소스톤\node_modules\@rollup\rollup-linux-arm64-gnu
+67 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@rollup\\rollup-linux-arm64-gnu' ]
+68 verbose reify failed optional dependency D:\원소스톤\node_modules\@rollup\rollup-linux-arm-musleabihf
+69 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@rollup\\rollup-linux-arm-musleabihf' ]
+70 verbose reify failed optional dependency D:\원소스톤\node_modules\@rollup\rollup-linux-arm-gnueabihf
+71 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@rollup\\rollup-linux-arm-gnueabihf' ]
+72 verbose reify failed optional dependency D:\원소스톤\node_modules\@rollup\rollup-freebsd-x64
+73 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@rollup\\rollup-freebsd-x64' ]
+74 verbose reify failed optional dependency D:\원소스톤\node_modules\@rollup\rollup-freebsd-arm64
+75 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@rollup\\rollup-freebsd-arm64' ]
+76 verbose reify failed optional dependency D:\원소스톤\node_modules\@rollup\rollup-darwin-x64
+77 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@rollup\\rollup-darwin-x64' ]
+78 verbose reify failed optional dependency D:\원소스톤\node_modules\@rollup\rollup-darwin-arm64
+79 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@rollup\\rollup-darwin-arm64' ]
+80 verbose reify failed optional dependency D:\원소스톤\node_modules\@rollup\rollup-android-arm64
+81 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@rollup\\rollup-android-arm64' ]
+82 verbose reify failed optional dependency D:\원소스톤\node_modules\@rollup\rollup-android-arm-eabi
+83 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@rollup\\rollup-android-arm-eabi' ]
+84 verbose reify failed optional dependency D:\원소스톤\node_modules\@esbuild\win32-ia32
+85 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@esbuild\\win32-ia32' ]
+86 verbose reify failed optional dependency D:\원소스톤\node_modules\@esbuild\win32-arm64
+87 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@esbuild\\win32-arm64' ]
+88 verbose reify failed optional dependency D:\원소스톤\node_modules\@esbuild\sunos-x64
+89 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@esbuild\\sunos-x64' ]
+90 verbose reify failed optional dependency D:\원소스톤\node_modules\@esbuild\openbsd-x64
+91 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@esbuild\\openbsd-x64' ]
+92 verbose reify failed optional dependency D:\원소스톤\node_modules\@esbuild\netbsd-x64
+93 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@esbuild\\netbsd-x64' ]
+94 verbose reify failed optional dependency D:\원소스톤\node_modules\@esbuild\linux-x64
+95 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@esbuild\\linux-x64' ]
+96 verbose reify failed optional dependency D:\원소스톤\node_modules\@esbuild\linux-s390x
+97 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@esbuild\\linux-s390x' ]
+98 verbose reify failed optional dependency D:\원소스톤\node_modules\@esbuild\linux-riscv64
+99 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@esbuild\\linux-riscv64' ]
+100 verbose reify failed optional dependency D:\원소스톤\node_modules\@esbuild\linux-ppc64
+101 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@esbuild\\linux-ppc64' ]
+102 verbose reify failed optional dependency D:\원소스톤\node_modules\@esbuild\linux-mips64el
+103 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@esbuild\\linux-mips64el' ]
+104 verbose reify failed optional dependency D:\원소스톤\node_modules\@esbuild\linux-loong64
+105 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@esbuild\\linux-loong64' ]
+106 verbose reify failed optional dependency D:\원소스톤\node_modules\@esbuild\linux-ia32
+107 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@esbuild\\linux-ia32' ]
+108 verbose reify failed optional dependency D:\원소스톤\node_modules\@esbuild\linux-arm64
+109 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@esbuild\\linux-arm64' ]
+110 verbose reify failed optional dependency D:\원소스톤\node_modules\@esbuild\linux-arm
+111 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@esbuild\\linux-arm' ]
+112 verbose reify failed optional dependency D:\원소스톤\node_modules\@esbuild\freebsd-x64
+113 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@esbuild\\freebsd-x64' ]
+114 verbose reify failed optional dependency D:\원소스톤\node_modules\@esbuild\freebsd-arm64
+115 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@esbuild\\freebsd-arm64' ]
+116 verbose reify failed optional dependency D:\원소스톤\node_modules\@esbuild\darwin-x64
+117 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@esbuild\\darwin-x64' ]
+118 verbose reify failed optional dependency D:\원소스톤\node_modules\@esbuild\darwin-arm64
+119 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@esbuild\\darwin-arm64' ]
+120 verbose reify failed optional dependency D:\원소스톤\node_modules\@esbuild\android-x64
+121 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@esbuild\\android-x64' ]
+122 verbose reify failed optional dependency D:\원소스톤\node_modules\@esbuild\android-arm64
+123 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@esbuild\\android-arm64' ]
+124 verbose reify failed optional dependency D:\원소스톤\node_modules\@esbuild\android-arm
+125 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@esbuild\\android-arm' ]
+126 verbose reify failed optional dependency D:\원소스톤\node_modules\@esbuild\aix-ppc64
+127 silly reify mark deleted [ 'D:\\원소스톤\\node_modules\\@esbuild\\aix-ppc64' ]
+128 http cache @types/react@https://registry.npmjs.org/@types/react/-/react-18.3.28.tgz 0ms (cache hit)
+129 http cache csstype@https://registry.npmjs.org/csstype/-/csstype-3.2.3.tgz 0ms (cache hit)
+130 silly tarball no local data for @types/react@https://registry.npmjs.org/@types/react/-/react-18.3.28.tgz. Extracting by manifest.
+131 http cache @types/react-dom@https://registry.npmjs.org/@types/react-dom/-/react-dom-18.3.7.tgz 0ms (cache hit)
+132 silly tarball no local data for csstype@https://registry.npmjs.org/csstype/-/csstype-3.2.3.tgz. Extracting by manifest.
+133 http cache @types/prop-types@https://registry.npmjs.org/@types/prop-types/-/prop-types-15.7.15.tgz 0ms (cache hit)
+134 silly tarball no local data for @types/react-dom@https://registry.npmjs.org/@types/react-dom/-/react-dom-18.3.7.tgz. Extracting by manifest.
+135 silly tarball no local data for @types/prop-types@https://registry.npmjs.org/@types/prop-types/-/prop-types-15.7.15.tgz. Extracting by manifest.
+136 http fetch GET 200 https://registry.npmjs.org/@types/prop-types/-/prop-types-15.7.15.tgz 108ms (cache miss)
+137 http fetch GET 200 https://registry.npmjs.org/@types/react-dom/-/react-dom-18.3.7.tgz 132ms (cache miss)
+138 http fetch GET 200 https://registry.npmjs.org/@types/react/-/react-18.3.28.tgz 143ms (cache miss)
+139 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 171ms
+140 silly audit report {
+140 silly audit report   esbuild: [
+140 silly audit report     {
+140 silly audit report       id: 1102341,
+140 silly audit report       url: 'https://github.com/advisories/GHSA-67mh-4wv8-2f99',
+140 silly audit report       title: 'esbuild enables any website to send any requests to the development server and read the response',
+140 silly audit report       severity: 'moderate',
+140 silly audit report       vulnerable_versions: '<=0.24.2',
+140 silly audit report       cwe: [Array],
+140 silly audit report       cvss: [Object]
+140 silly audit report     }
+140 silly audit report   ],
+140 silly audit report   vite: [
+140 silly audit report     {
+140 silly audit report       id: 1116229,
+140 silly audit report       url: 'https://github.com/advisories/GHSA-4w7w-66w2-5vf9',
+140 silly audit report       title: 'Vite Vulnerable to Path Traversal in Optimized Deps `.map` Handling',
+140 silly audit report       severity: 'moderate',
+140 silly audit report       vulnerable_versions: '<=6.4.1',
+140 silly audit report       cwe: [Array],
+140 silly audit report       cvss: [Object]
+140 silly audit report     }
+140 silly audit report   ]
+140 silly audit report }
+141 silly packumentCache corgi:https://registry.npmjs.org/esbuild cache-miss
+142 silly packumentCache corgi:https://registry.npmjs.org/vite cache-miss
+143 http cache https://registry.npmjs.org/esbuild 13ms (cache hit)
+144 silly packumentCache corgi:https://registry.npmjs.org/esbuild set size:885757 disposed:false
+145 http fetch GET 200 https://registry.npmjs.org/csstype/-/csstype-3.2.3.tgz 169ms (cache miss)
+146 http cache https://registry.npmjs.org/vite 30ms (cache hit)
+147 silly packumentCache corgi:https://registry.npmjs.org/vite set size:2240862 disposed:false
+148 silly packumentCache corgi:https://registry.npmjs.org/@vitejs%2fplugin-react cache-miss
+149 http cache https://registry.npmjs.org/@vitejs%2fplugin-react 13ms (cache hit)
+150 silly packumentCache corgi:https://registry.npmjs.org/@vitejs%2fplugin-react set size:112470 disposed:false
+151 silly ADD node_modules/csstype
+152 silly ADD node_modules/@types/prop-types
+153 silly ADD node_modules/@types/react-dom
+154 silly ADD node_modules/@types/react
+155 silly ADD
+156 silly ADD
+157 silly ADD
+158 silly ADD
+159 silly ADD
+160 silly ADD
+161 silly ADD
+162 silly ADD
+163 silly ADD
+164 silly ADD
+165 silly ADD
+166 silly ADD
+167 silly ADD
+168 silly ADD
+169 silly ADD
+170 silly ADD
+171 silly ADD
+172 silly ADD
+173 silly ADD
+174 silly ADD
+175 silly ADD
+176 silly ADD
+177 silly ADD
+178 silly ADD
+179 silly ADD
+180 silly ADD
+181 silly ADD
+182 silly ADD
+183 silly ADD
+184 silly ADD
+185 silly ADD
+186 silly ADD
+187 silly ADD
+188 silly ADD
+189 silly ADD
+190 silly ADD
+191 silly ADD
+192 silly ADD
+193 silly ADD
+194 silly ADD
+195 silly ADD
+196 silly ADD
+197 silly ADD
+198 silly ADD
+199 silly ADD
+200 silly ADD
+201 verbose cwd D:\원소스톤
+202 verbose os Windows_NT 10.0.26200
+203 verbose node v22.20.0
+204 verbose npm  v10.9.3
+205 verbose exit 0
+206 info ok
